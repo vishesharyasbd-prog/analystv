@@ -1,0 +1,369 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#061a13">
+<title>Analyst Ranveer | Official Cricket Channel</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Orbitron:wght@600;700;800;900&family=Rajdhani:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+}
+
+body{
+ min-height:100vh;
+ min-height:100svh;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ padding:18px;
+ overflow-x:hidden;
+ font-family:'Rajdhani',sans-serif;
+ color:#fff;
+ background:
+ radial-gradient(ellipse at 15% 15%,rgba(0,255,143,.15),transparent 40%),
+ radial-gradient(ellipse at 90% 90%,rgba(225,186,45,.13),transparent 40%),
+ linear-gradient(145deg,#03140e,#09291c,#04140e);
+}
+
+body:before{
+ content:"";
+ position:fixed;
+ inset:0;
+ pointer-events:none;
+ opacity:.13;
+ background-image:
+ linear-gradient(rgba(190,255,200,.1) 1px,transparent 1px),
+ linear-gradient(90deg,rgba(190,255,200,.1) 1px,transparent 1px);
+ background-size:42px 42px;
+}
+
+.glow{
+ position:fixed;
+ width:220px;
+ height:220px;
+ border-radius:50%;
+ filter:blur(100px);
+ pointer-events:none;
+ opacity:.18;
+}
+.glow.one{background:#00ff9d;top:-100px;left:-100px}
+.glow.two{background:#d8b52c;bottom:-100px;right:-100px}
+
+.card{
+ position:relative;
+ width:100%;
+ max-width:390px;
+ padding:24px 20px 18px;
+ text-align:center;
+ border-radius:22px;
+ overflow:hidden;
+ background:linear-gradient(150deg,rgba(12,57,38,.96),rgba(3,20,13,.98));
+ border:1px solid rgba(213,197,94,.32);
+ box-shadow:
+ 0 0 35px rgba(0,255,145,.12),
+ 0 0 45px rgba(222,184,52,.06),
+ inset 0 1px 20px rgba(255,255,255,.035);
+}
+
+.card:before{
+ content:"";
+ position:absolute;
+ top:0;
+ left:-100%;
+ width:60%;
+ height:2px;
+ background:linear-gradient(90deg,transparent,#fff3a1,#c5ef62,transparent);
+ animation:topShine 4s infinite;
+}
+@keyframes topShine{to{left:150%}}
+
+.header{
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ margin-bottom:19px;
+}
+
+.brand-label{
+ font-family:'Orbitron',sans-serif;
+ font-size:9px;
+ font-weight:800;
+ letter-spacing:1px;
+ color:#c9e7ad;
+}
+
+.status{
+ display:flex;
+ align-items:center;
+ gap:6px;
+ color:#d8f77d;
+ font-family:'Orbitron',sans-serif;
+ font-size:8px;
+ font-weight:700;
+}
+
+.status i{
+ width:7px;
+ height:7px;
+ border-radius:50%;
+ background:#c5ff66;
+ box-shadow:0 0 10px #c5ff66;
+ animation:pulse 1s infinite alternate;
+}
+@keyframes pulse{to{opacity:.3}}
+
+.logo{
+ width:110px;
+ height:110px;
+ margin:0 auto 17px;
+ padding:4px;
+ border-radius:50%;
+ background:conic-gradient(#fff1a0,#b9e84b,#00d98a,#fff1a0);
+ box-shadow:0 0 18px rgba(204,235,93,.4);
+ animation:logoPulse 3s infinite alternate;
+}
+@keyframes logoPulse{
+ to{box-shadow:0 0 32px rgba(204,235,93,.65)}
+}
+.logo img{
+ width:100%;
+ height:100%;
+ display:block;
+ object-fit:cover;
+ border-radius:50%;
+ border:3px solid #092b1b;
+}
+
+.eyebrow{
+ font-family:'Orbitron',sans-serif;
+ font-size:9px;
+ font-weight:700;
+ letter-spacing:3px;
+ color:#c9f17b;
+ margin-bottom:9px;
+}
+
+h1{
+ font-family:'Barlow Condensed',sans-serif;
+ font-size:53px;
+ font-weight:900;
+ line-height:.94;
+ letter-spacing:1px;
+ text-transform:uppercase;
+ background:linear-gradient(180deg,#fff9d5,#f1d86e 45%,#b5e54b 80%,#fff0a1);
+ -webkit-background-clip:text;
+ background-clip:text;
+ color:transparent;
+ filter:drop-shadow(0 3px 12px rgba(219,191,81,.2));
+}
+
+.subtitle{
+ margin-top:10px;
+ color:#c5e0c8;
+ font-family:'Orbitron',sans-serif;
+ font-size:9px;
+ letter-spacing:1.8px;
+ font-weight:700;
+}
+
+.divider{
+ height:1px;
+ width:75%;
+ margin:19px auto;
+ background:linear-gradient(90deg,transparent,#d9c65b,#9de86b,transparent);
+}
+
+.description{
+ font-size:15px;
+ line-height:1.5;
+ font-weight:600;
+ color:#d7e7d9;
+ margin-bottom:18px;
+}
+ .features{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:9px;
+ margin-bottom:21px;
+}
+
+.feature{
+ padding:11px 5px;
+ border-radius:9px;
+ background:linear-gradient(135deg,rgba(164,223,89,.09),rgba(255,255,255,.025));
+ border:1px solid rgba(198,224,99,.22);
+}
+.feature strong{
+ display:block;
+ font-family:'Orbitron',sans-serif;
+ font-size:10px;
+ color:#e1e98b;
+}
+.feature small{
+ display:block;
+ color:#a7c5ae;
+ font-size:11px;
+ margin-top:3px;
+}
+
+.join{
+ width:100%;
+ min-height:57px;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ gap:10px;
+ border-radius:11px;
+ position:relative;
+ overflow:hidden;
+ text-decoration:none;
+ color:#10230d;
+ font-family:'Orbitron',sans-serif;
+ font-size:12px;
+ font-weight:900;
+ letter-spacing:.5px;
+ background:linear-gradient(110deg,#a5d83d,#f5e78a,#c5ed52,#e3b942);
+ box-shadow:0 5px 25px rgba(206,225,68,.25),inset 0 1px 3px rgba(255,255,255,.7);
+ animation:buttonPulse 2.5s infinite;
+ transition:.2s;
+}
+
+.join:before{
+ content:"";
+ position:absolute;
+ top:0;
+ left:-100%;
+ height:100%;
+ width:45%;
+ background:linear-gradient(90deg,transparent,rgba(255,255,255,.7),transparent);
+ transform:skewX(-22deg);
+ animation:buttonShine 3s infinite;
+}
+
+.join span{
+ position:relative;
+ z-index:1;
+}
+
+@keyframes buttonShine{to{left:160%}}
+@keyframes buttonPulse{
+ 50%{box-shadow:0 5px 32px rgba(206,225,68,.5)}
+}
+.join:active{transform:scale(.97)}
+
+.note{
+ margin-top:12px;
+ color:#9dbba0;
+ font-size:11px;
+ font-weight:700;
+ letter-spacing:1px;
+}
+
+.footer{
+ margin-top:20px;
+ padding-top:12px;
+ border-top:1px solid rgba(255,255,255,.08);
+ font-family:'Orbitron',sans-serif;
+ color:rgba(222,216,153,.55);
+ font-size:8px;
+ letter-spacing:2px;
+}
+
+@media(max-width:350px){
+ .card{padding:19px 14px 15px}
+ h1{font-size:45px}
+ .logo{width:95px;height:95px}
+ .join{font-size:10px}
+}
+
+@media(max-height:650px){
+ .card{padding:15px 17px}
+ .header{margin-bottom:10px}
+ .logo{width:85px;height:85px;margin-bottom:10px}
+ h1{font-size:43px}
+ .divider{margin:12px auto}
+ .description{margin-bottom:12px}
+ .features{margin-bottom:14px}
+ .footer{margin-top:12px;padding-top:8px}
+}
+</style>
+</head>
+
+<body>
+
+<div class="glow one"></div>
+<div class="glow two"></div>
+
+<main class="card">
+
+ <div class="header">
+  <div class="brand-label">RANVEER NETWORK</div>
+  <div class="status">
+   <i></i> CRICKET INSIGHTS
+  </div>
+ </div>
+
+ <div class="logo">
+  <img
+   src="https://i.postimg.cc/B63KgYRz/IMG-20261228-003217-468.jpg"
+   alt="Analyst Ranveer Logo"
+   loading="eager"
+   onerror="this.onerror=null;this.src='./logo.png';"
+  >
+ </div>
+
+ <div class="eyebrow">THE GAME INTELLIGENCE</div>
+
+ <h1>ANALYST<br>RANVEER</h1>
+
+ <div class="subtitle">
+  CRICKET • ANALYSIS • INSIGHTS
+ </div>
+
+ <div class="divider"></div>
+
+ <p class="description">
+  Cricket insights, match analysis<br>
+  and toss-related updates.
+ </p>
+
+ <div class="features">
+  <div class="feature">
+   <strong>✦ MATCH</strong>
+   <small>Match Analysis</small>
+  </div>
+  <div class="feature">
+   <strong>✦ TOSS</strong>
+   <small>Toss Updates</small>
+  </div>
+ </div>
+
+ <a
+  class="join"
+  href="https://t.me/+G8_qyshGEsc2ZDA1"
+  target="_blank"
+  rel="noopener noreferrer">
+  <span>✈ JOIN TELEGRAM CHANNEL</span>
+  <span>➜</span>
+ </a>
+
+ <div class="note">
+  YOUR CRICKET UPDATE HUB
+ </div>
+
+ <div class="footer">
+  POWERED BY YOUR BRAND
+ </div>
+
+</main>
+
+</body>
+</html>
